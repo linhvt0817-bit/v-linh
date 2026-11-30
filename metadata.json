@@ -1,0 +1,8 @@
+{
+  "name": "Dược Lâm Sàng — Trợ lý Tra cứu & Cảnh báo Tương tác Thuốc",
+  "description": "Công cụ hỗ trợ sinh viên Dược phân tích tương tác thuốc tiềm ẩn, phân loại mức độ nghiêm trọng (Nhẹ, Trung bình, Nghiêm trọng) và giải thích cơ chế dược lý lâm sàng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
